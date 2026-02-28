@@ -1,4 +1,4 @@
-const ws = new WebSocket("ws://localhost:3000");
+const ws = new WebSocket("wss://abc123.ngrok-free.app");
 
 const messages = document.getElementById("messages");
 
